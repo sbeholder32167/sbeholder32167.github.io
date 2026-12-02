@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-12-02T10:58:22+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">HS Workshop</title><subtitle>앱이나 웹 어플리케이션 등을 개발하는 1인 개발자입니다.</subtitle><author><name>Silent Beholder</name></author><entry><title type="html">Resource Server Template Code 백지화</title><link href="http://localhost:4000/posts/2026-12-02-posts-discuss/" rel="alternate" type="text/html" title="Resource Server Template Code 백지화" /><published>2026-12-02T10:10:00+09:00</published><updated>2026-12-02T10:10:00+09:00</updated><id>http://localhost:4000/posts/posts-discuss</id><content type="html" xml:base="http://localhost:4000/posts/2026-12-02-posts-discuss/"><![CDATA[<p><br />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sbeholder32167.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sbeholder32167.github.io/" rel="alternate" type="text/html" /><updated>2026-12-02T11:46:27+09:00</updated><id>https://sbeholder32167.github.io/feed.xml</id><title type="html">HS Workshop</title><subtitle>앱이나 웹 어플리케이션 등을 개발하는 1인 개발자입니다.</subtitle><author><name>Silent Beholder</name></author><entry><title type="html">Resource Server Template Code 백지화</title><link href="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/" rel="alternate" type="text/html" title="Resource Server Template Code 백지화" /><published>2026-12-02T10:10:00+09:00</published><updated>2026-12-02T10:10:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/"><![CDATA[<p><br />
  Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다.
 <br /></p>
 <hr />
@@ -42,7 +42,7 @@ FGA 기능의 연동 측면에서도 굳이 레거시 Resource Server 템플릿 
 더 나은 솔루션과 제안을 드리기 위해서는 제가 먼저 삽질하고 노하우를 알고 있어야 하기 때문입니다.<br />
 <br />
 감사합니다<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다.]]></summary></entry><entry><title type="html">Secret Note App 무료화</title><link href="http://localhost:4000/posts/2026-11-13-posts-discuss_secretnote/" rel="alternate" type="text/html" title="Secret Note App 무료화" /><published>2026-11-13T10:10:00+09:00</published><updated>2026-11-13T10:10:00+09:00</updated><id>http://localhost:4000/posts/posts-discuss_secretnote</id><content type="html" xml:base="http://localhost:4000/posts/2026-11-13-posts-discuss_secretnote/"><![CDATA[<p><br />
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다.]]></summary></entry><entry><title type="html">Secret Note App 무료화</title><link href="https://sbeholder32167.github.io/posts/2026-11-13-posts-discuss_secretnote/" rel="alternate" type="text/html" title="Secret Note App 무료화" /><published>2026-11-13T10:10:00+09:00</published><updated>2026-11-13T10:10:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss_secretnote</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-11-13-posts-discuss_secretnote/"><![CDATA[<p><br />
 광고 없이 완전 무료화로 전환하였습니다.
 <br /></p>
 <hr />
@@ -130,7 +130,7 @@ Export 기능 추가 업데이트는 좀 시간이 걸릴 것으로 생각됩니
 저를 빨리 쫒아낸다면, 우선도를 높여 빨리 진행해야겠지만요.<br />
 이 업데이트가 진행되면 그때 포스트로 올리겠습니다.<br />
 감사합니다.<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[광고 없이 완전 무료화로 전환하였습니다.]]></summary></entry><entry><title type="html">왜 최신 Keycloak을 적용하려 하세요?</title><link href="http://localhost:4000/posts/2026-11-05-posts-discuss/" rel="alternate" type="text/html" title="왜 최신 Keycloak을 적용하려 하세요?" /><published>2026-11-05T08:10:00+09:00</published><updated>2026-11-05T08:10:00+09:00</updated><id>http://localhost:4000/posts/posts-discuss</id><content type="html" xml:base="http://localhost:4000/posts/2026-11-05-posts-discuss/"><![CDATA[<p><br />
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[광고 없이 완전 무료화로 전환하였습니다.]]></summary></entry><entry><title type="html">왜 최신 Keycloak을 적용하려 하세요?</title><link href="https://sbeholder32167.github.io/posts/2026-11-05-posts-discuss/" rel="alternate" type="text/html" title="왜 최신 Keycloak을 적용하려 하세요?" /><published>2026-11-05T08:10:00+09:00</published><updated>2026-11-05T08:10:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-11-05-posts-discuss/"><![CDATA[<p><br />
 오래된 구형 애플리케이션에 왜 최신 Keycloak을 연동하려 하시나요?
 <br /></p>
 <hr />
@@ -202,7 +202,7 @@ JSON Import 방식과, User Storage SPI방식이 그것입니다.<br />
 2단계까지라고 하더라도, MSA전환과 구성 솔루션들(Spring Cloud Gateway등)에 대한 지식과 경험을 상당량 습득할수 있다고 봅니다.<br />
 <br />
 감사합니다<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[오래된 구형 애플리케이션에 왜 최신 Keycloak을 연동하려 하시나요?]]></summary></entry><entry><title type="html">‘다중 인가 검증’ 시연 영상</title><link href="http://localhost:4000/posts/2026-10-31-posts-progress/" rel="alternate" type="text/html" title="‘다중 인가 검증’ 시연 영상" /><published>2026-10-31T10:30:00+09:00</published><updated>2026-10-31T10:30:00+09:00</updated><id>http://localhost:4000/posts/posts-progress</id><content type="html" xml:base="http://localhost:4000/posts/2026-10-31-posts-progress/"><![CDATA[<p><br /></p>
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[오래된 구형 애플리케이션에 왜 최신 Keycloak을 연동하려 하시나요?]]></summary></entry><entry><title type="html">‘다중 인가 검증’ 시연 영상</title><link href="https://sbeholder32167.github.io/posts/2026-10-31-posts-progress/" rel="alternate" type="text/html" title="‘다중 인가 검증’ 시연 영상" /><published>2026-10-31T10:30:00+09:00</published><updated>2026-10-31T10:30:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-progress</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-10-31-posts-progress/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
@@ -250,7 +250,7 @@ Resource 정보의 Cache 또는 인가 포인트 정보의 Cache를 Refresh하�
 다음엔, 최신 Keycloak을 이용하여 왜 Legacy Spring / 전자정부 어플리케이션과 연동하는지, 이 목적에 따른 내용을 소개해드릴까 합니다.<br />
 <br />
 감사합니다<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Keycloak 인가 기능을 이용한 심층 방어?</title><link href="http://localhost:4000/posts/2026-10-12-posts-progres/" rel="alternate" type="text/html" title="Keycloak 인가 기능을 이용한 심층 방어?" /><published>2026-10-12T11:30:00+09:00</published><updated>2026-10-12T11:30:00+09:00</updated><id>http://localhost:4000/posts/posts-progres</id><content type="html" xml:base="http://localhost:4000/posts/2026-10-12-posts-progres/"><![CDATA[<p><br /></p>
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Keycloak 인가 기능을 이용한 심층 방어?</title><link href="https://sbeholder32167.github.io/posts/2026-10-12-posts-progres/" rel="alternate" type="text/html" title="Keycloak 인가 기능을 이용한 심층 방어?" /><published>2026-10-12T11:30:00+09:00</published><updated>2026-10-12T11:30:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-progres</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-10-12-posts-progres/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
@@ -345,7 +345,7 @@ RPT Cache로 어느정도 완화시킬수 있겠으나, 만능 해결사라고 �
 위 내용은 "Keycloak 인가 기능을 이용한 Scope 기반 접근 제어" 시연 영상에서 다룰 생각입니다.<br />
 <br />
 감사합니다<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Scope에 대한 고민</title><link href="http://localhost:4000/posts/2026-10-05-posts-discuss_scopes/" rel="alternate" type="text/html" title="Scope에 대한 고민" /><published>2026-10-05T11:15:00+09:00</published><updated>2026-10-05T11:15:00+09:00</updated><id>http://localhost:4000/posts/posts-discuss_scopes</id><content type="html" xml:base="http://localhost:4000/posts/2026-10-05-posts-discuss_scopes/"><![CDATA[<p><br /></p>
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Scope에 대한 고민</title><link href="https://sbeholder32167.github.io/posts/2026-10-05-posts-discuss_scopes/" rel="alternate" type="text/html" title="Scope에 대한 고민" /><published>2026-10-05T11:15:00+09:00</published><updated>2026-10-05T11:15:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss_scopes</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-10-05-posts-discuss_scopes/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
@@ -416,7 +416,7 @@ Method Annotation은 이를 구현하기 용이하게 해줄 방법이라고 생
 위 작업은 Kakao Provider를 작성한 이후의 작업이 될것 같습니다.<br />
 <br />
 감사합니다<br />
-</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">인가 기능을 이용한 RBAC 영상</title><link href="http://localhost:4000/posts/2026-10-01-posts-progress/" rel="alternate" type="text/html" title="인가 기능을 이용한 RBAC 영상" /><published>2026-10-01T11:53:00+09:00</published><updated>2026-10-01T11:53:00+09:00</updated><id>http://localhost:4000/posts/posts-progress</id><content type="html" xml:base="http://localhost:4000/posts/2026-10-01-posts-progress/"><![CDATA[<p><br /></p>
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">인가 기능을 이용한 RBAC 영상</title><link href="https://sbeholder32167.github.io/posts/2026-10-01-posts-progress/" rel="alternate" type="text/html" title="인가 기능을 이용한 RBAC 영상" /><published>2026-10-01T11:53:00+09:00</published><updated>2026-10-01T11:53:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-progress</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-10-01-posts-progress/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
@@ -467,7 +467,7 @@ OIDC Template Code-Authz는 그 환경을 기반으로 추가적인 인가 기�
 </div>
 <p><br /></p>
 
-<p>감사합니다<br /></p>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">인가 기능을 이용한 RBAC</title><link href="http://localhost:4000/posts/2026-09-14-posts-progress/" rel="alternate" type="text/html" title="인가 기능을 이용한 RBAC" /><published>2026-09-14T11:21:56+09:00</published><updated>2026-09-14T11:21:56+09:00</updated><id>http://localhost:4000/posts/posts-progress</id><content type="html" xml:base="http://localhost:4000/posts/2026-09-14-posts-progress/"><![CDATA[<p><br /></p>
+<p>감사합니다<br /></p>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">인가 기능을 이용한 RBAC</title><link href="https://sbeholder32167.github.io/posts/2026-09-14-posts-progress/" rel="alternate" type="text/html" title="인가 기능을 이용한 RBAC" /><published>2026-09-14T11:21:56+09:00</published><updated>2026-09-14T11:21:56+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-progress</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-09-14-posts-progress/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
@@ -514,7 +514,7 @@ Kakao Provider는 이번 이슈 처리 이후의 작업이 되겠네요.<br />
 </div>
 <p><br /></p>
 
-<p>감사합니다<br /></p>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Github Pages를 오픈했습니다</title><link href="http://localhost:4000/posts/2026-08-30-posts-test/" rel="alternate" type="text/html" title="Github Pages를 오픈했습니다" /><published>2026-08-30T10:21:56+09:00</published><updated>2026-08-30T10:21:56+09:00</updated><id>http://localhost:4000/posts/posts-test</id><content type="html" xml:base="http://localhost:4000/posts/2026-08-30-posts-test/"><![CDATA[<p><br /></p>
+<p>감사합니다<br /></p>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[]]></summary></entry><entry><title type="html">Github Pages를 오픈했습니다</title><link href="https://sbeholder32167.github.io/posts/2026-08-30-posts-test/" rel="alternate" type="text/html" title="Github Pages를 오픈했습니다" /><published>2026-08-30T10:21:56+09:00</published><updated>2026-08-30T10:21:56+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-test</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-08-30-posts-test/"><![CDATA[<p><br /></p>
 
 <p><br /></p>
 <hr />
