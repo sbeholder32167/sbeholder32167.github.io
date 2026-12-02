@@ -35,6 +35,12 @@ var store = [{
         "url": "/products/oidc_template_code/2026-10-11-product-oidc-template-code-client/",
         "teaser": null
       },{
+        "title": "OIDC Template Code-Client 소개",
+        "excerpt":"코드 개선 사항 (2026-12-02) 안녕하세요. 코드 개선에 따른 변경사항을 알려드립니다. 이용 시 참조하시기 바랍니다. 변경 사항 1. Adapter Interface의 구조를 변경하였습니다. Client 패키지와 Authz 패키지에서 사용되는 Interface가 모두 adapter 패키지 하나에 있었습니다. Client 패키지와 Authz 패키지를 완전히 분리하면서 관련 Adapter Interface도 분리되었습니다. Interface의 구조가 변경되어 이를 구현한 구현체 Class에서 import...","categories": [],
+        "tags": [],
+        "url": "/products/oidc_template_code/2026-12-02-product-oidc-template-code-client/",
+        "teaser": null
+      },{
         "title": "Github Pages를 오픈했습니다",
         "excerpt":"Github Pages도 처음이고, Jekyll도 처음이다 보니 엉성한 부분이 많습니다 하지만 지금까지 누구나 쉽게 사용할수 있었던 채널들보다는 달리 새로운 방법을 이용하고 싶었습니다 다른 사람들과 뭔가 차별점도 보이고 싶었습니다 이렇게 작성하고 보니 용도 측면에서는 만족스럽습니다 약간 까다롭다는 생각도 들지만 오히려 각 페이지에 대한 커스터마이징의 한계가 거의 없으니, 자유로움 측면에서는 포털 사이트 블로그들에...","categories": [],
         "tags": [],
@@ -81,6 +87,12 @@ var store = [{
         "excerpt":"광고 없이 완전 무료화로 전환하였습니다. Secret Note 오늘은 제 첫 앱인 Secret Note의 무료화 업데이트에 관련하여 포스트를 올립니다. 원래 무료 앱으로 기획하고 출시했지만, 약간의 수익도 추구했습니다. 비밀번호를 관리하는 앱에 무슨 광고 수익이냐 의문을 가지실 수도 있겠지만, 안전한 보관과 그 보관을 위한 동작에 따른 수고비(?) 정도로 생각되었으면 합니다. 기획 자체도, 일반적으로...","categories": [],
         "tags": [],
         "url": "/posts/2026-11-13-posts-discuss_secretnote/",
+        "teaser": null
+      },{
+        "title": "Resource Server Template Code 백지화",
+        "excerpt":"Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다. OIDC Template Code Client를 제작하고 Keycloak의 FGA(Fine-grained Authorization)을 연동하는 Authz 패키지까지 제작한 후, Resource Server를 위한 템플릿 코드를 작성하려 했습니다. 하지만, 그 코드의 개발은 착수하지 않는것이 좋다고 생각되었습니다. 용도가 없어 사용되지 않을거라는 예상 때문입니다. 레거시 애플리케이션(Spring / 전자정부)을 최신 Keycloak에 연동할...","categories": [],
+        "tags": [],
+        "url": "/posts/2026-12-02-posts-discuss/",
         "teaser": null
       },{
         "title": "Secret Note 소개",
