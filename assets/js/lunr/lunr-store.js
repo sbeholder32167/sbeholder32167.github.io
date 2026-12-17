@@ -35,10 +35,16 @@ var store = [{
         "url": "/products/oidc_template_code/2026-10-11-product-oidc-template-code-client/",
         "teaser": null
       },{
-        "title": "OIDC Template Code-Client 소개",
+        "title": "OIDC Template Code-Client 개선사항",
         "excerpt":"코드 개선 사항 (2026-12-02) 안녕하세요. 코드 개선에 따른 변경사항을 알려드립니다. 이용 시 참조하시기 바랍니다. 변경 사항 1. Adapter Interface의 구조를 변경하였습니다. Client 패키지와 Authz 패키지에서 사용되는 Interface가 모두 adapter 패키지 하나에 있었습니다. Client 패키지와 Authz 패키지를 완전히 분리하면서 관련 Adapter Interface도 분리되었습니다. Interface의 구조가 변경되어 이를 구현한 구현체 Class에서 import...","categories": [],
         "tags": [],
         "url": "/products/oidc_template_code/2026-12-02-product-oidc-template-code-client/",
+        "teaser": null
+      },{
+        "title": "OIDC Template Code-Client 개선사항",
+        "excerpt":"코드 개선 사항 (2026-12-16) 안녕하세요. 코드 개선에 따른 변경사항을 알려드립니다. 이용 시 참조하시기 바랍니다. 변경 사항 1. XML 설정 분량을 대폭 줄였습니다. 현재까지 사용되던 XML 설정 내역 중, 사용자 커스터마이징 Bean 정의를 제외한 Core Bean들은 Java 설정 파일로 분리했습니다. 적용 시 '추가적으로 세션 확인을 제외할 URI 리스트','추상 인터페이스 구현체 5종'...","categories": [],
+        "tags": [],
+        "url": "/products/oidc_template_code/2026-12-17-product-oidc-template-code-client/",
         "teaser": null
       },{
         "title": "Github Pages를 오픈했습니다",
@@ -93,6 +99,12 @@ var store = [{
         "excerpt":"Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다. OIDC Template Code Client를 제작하고 Keycloak의 FGA(Fine-grained Authorization)을 연동하는 Authz 패키지까지 제작한 후, Resource Server를 위한 템플릿 코드를 작성하려 했습니다. 하지만, 그 코드의 개발은 착수하지 않는것이 좋다고 생각되었습니다. 용도가 없어 사용되지 않을거라는 예상 때문입니다. 레거시 애플리케이션(Spring / 전자정부)을 최신 Keycloak에 연동할...","categories": [],
         "tags": [],
         "url": "/posts/2026-12-02-posts-discuss/",
+        "teaser": null
+      },{
+        "title": "OIDC Template Code-Client 개선",
+        "excerpt":"오랫만에 OIDC Template Code 개선 소식을 올립니다. 안녕하세요. OIDC Template Code-Client에 대한 개선 사항에 대한 후기(?)입니다. 이전 포스트에서 알려드린 대로, 지속적으로 Keycloak 관련 각 기능이나 SPI등의 숙지 및 PoC를 진행중에 있습니다. 그러면서 문득, 템플릿 코드가 과연 사용자 입장에서 사용하기 용이할까? 라는 생각이 들었습니다. 저도 다른 프로젝트 참여 시 타사의 솔루션이나...","categories": [],
+        "tags": [],
+        "url": "/posts/2026-12-17-posts-progress/",
         "teaser": null
       },{
         "title": "Secret Note 소개",

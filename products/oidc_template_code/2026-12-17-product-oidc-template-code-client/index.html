@@ -1,0 +1,471 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="ko-KR" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>OIDC Template Code-Client 개선사항 - HS Workshop</title>
+<meta name="description" content="코드 개선 사항 (2026-12-16)">
+
+
+  <meta name="author" content="Silent Beholder">
+  
+  <meta property="article:author" content="Silent Beholder">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="HS Workshop">
+<meta property="og:title" content="OIDC Template Code-Client 개선사항">
+<meta property="og:url" content="https://sbeholder32167.github.io/products/oidc_template_code/2026-12-17-product-oidc-template-code-client/">
+
+
+  <meta property="og:description" content="코드 개선 사항 (2026-12-16)">
+
+
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-17T10:00:00+09:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://sbeholder32167.github.io/products/oidc_template_code/2026-12-17-product-oidc-template-code-client/">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="HS Workshop Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          HS Workshop
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/posts/"
+                
+                
+              >Posts</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/products/"
+                
+                
+              >Products</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/labs/"
+                
+                
+              >Labs</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/services/"
+                
+                
+              >Services</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">토글 메뉴</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://sbeholder32167.github.io/" itemprop="url">Silent Beholder</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>정보 보안을 전공했으며, 앱이나 웹 어플리케이션 등을 개발하는 1인 개발자입니다.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">팔로우</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Kyunggi, Korea(South)</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="mailto:sbeholder6684@gmail.com" rel="nofollow noopener noreferrer me"><i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span></a></li>
+          
+        
+          
+            <li><a href="https://www.x.com/sbeholder_32167" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-square-x-twitter" aria-hidden="true"></i><span class="label">X</span></a></li>
+          
+        
+          
+            <li><a href="https://github.com/sbeholder32167" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="OIDC Template Code-Client 개선사항">
+    <meta itemprop="description" content="코드 개선 사항 (2026-12-16)">
+    <meta itemprop="datePublished" content="2026-12-17T10:00:00+09:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://sbeholder32167.github.io/products/oidc_template_code/2026-12-17-product-oidc-template-code-client/" itemprop="url">OIDC Template Code-Client 개선사항
+</a>
+          </h1>
+          
+
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <p style="font-size:18px;">코드 개선 사항 (2026-12-16)</p>
+<hr />
+
+<div style="font-size:18px;">
+안녕하세요.<br /><br />
+
+코드 개선에 따른 변경사항을 알려드립니다.<br />
+이용 시 참조하시기 바랍니다.<br />
+</div>
+<p><a href="https://github.com/sbeholder32167/oidctemplate_code_client"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<br /></p>
+<div style="font-size:18px;">
+<hr />
+<h6>변경 사항</h6>
+<br />
+
+1. XML 설정 분량을 대폭 줄였습니다.<br />
+<ul>
+    <li>현재까지 사용되던 XML 설정 내역 중, 사용자 커스터마이징 Bean 정의를 제외한 Core Bean들은 Java 설정 파일로 분리했습니다.</li>
+    <li>적용 시 '추가적으로 세션 확인을 제외할 URI 리스트','추상 인터페이스 구현체 5종' 및 '설정 관련 Bean 2종(OIDC Client Config, OIDC Provider Config)'' 만 정의하면 됩니다. 즉, XML 파일만 커스터마이징하면 됩니다.</li>
+    <li>Core Bean들을 설정한 Java 설정 파일 또한 직관적으로 작성되어 있기에 필요시 커스터마이징이 용이합니다.</li>
+    <li>Spring Security 사용 여부에 따라 설정을 적용할 때, 딱 한개의 Bean에서 class만 바꿔주면 동작하도록 개선했습니다.</li>
+    <li>예전처럼 200 Lines 가까이 되는 설정을 보고 커스터마이징 위치를 찾아 수정할 필요가 줄어들었습니다.</li>
+</ul>
+<br />
+
+2. OIDC 설정 내역을 담당하는 OIDC Config Bean을 Client와 Provider 두가지로 분리하였습니다.<br />
+<ul>
+    <li>OIDC Client Config Bean은 Client 애플리케이션에 관련된 각종 설정 사항을 담당합니다.</li>
+    <li>OIDC Provider Config Bean은 인증 공급자 서버(Keycloak, Google, Kakao, Naver)에 대한 설정 사항을 담당합니다.</li>
+</ul>
+<br />
+
+3. OIDC 세션관리를 담당하는 객체를 Interceptor에서 Filter로 변경하였습니다.<br />
+<ul>
+    <li>처음에 Interceptor로 설계했던 것은, FGA의 기능 확장을 고려한 선택이었습니다. Handler를 체크하여 FGA 활성 여부를 파악해야 했기 때문입니다.</li>
+    <li>하지만 FGA 관련 연동 기능이 Authz 패키지로 분리됨으로서, 굳이 Interceptor 설정을 고집할 이유가 없어졌습니다.</li>
+    <li>관련 Bean 설정은 OIDCCoreConfig 에서 찾아보실 수 있습니다.</li>
+</ul>
+<br />
+
+4. 시퀀스 다이어그램이 추가되었습니다.
+<ul>
+    <li>로그인, 로그아웃 절차등에 대한 시퀀스 다이어그램을 작성하였습니다.</li>
+    <li>본 템플릿 코드를 적용하기 전에, 각종 기능 동작에 대한 흐름을 확인하실 수 있습니다.</li>
+</ul>
+<br />
+
+
+이외 기타 자잘한 버그들이 수정되었습니다.<br />
+<br />
+
+<br />
+<hr />
+<div style="font-size:18px;">
+<h6>추후 변경 예정 사항</h6>
+<ul>
+    <li>FGA 연동을 담당하는 Authz 패키지의 XML 설정 내역을 개선할 예정입니다. 이 또한 Client 패키지와 유사한 방식으로 진행할 예정입니다.</li>
+</ul>
+<br />
+<hr />
+감사합니다.
+</div>
+</div>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> 업데이트:</strong> <time class="dt-published" datetime="2026-12-17T10:00:00+09:00">December 17, 2026</time></p>
+
+
+      </footer>
+
+      
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/products/oidc_template_code/2026-12-02-product-oidc-template-code-client/" class="pagination--pager" title="OIDC Template Code-Client 개선사항">이전</a>
+    
+    
+      <a href="#" class="pagination--pager disabled">다음</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>팔로우:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://www.x.com/sbeholder_32167" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-square-x-twitter" aria-hidden="true"></i> X</a></li>
+        
+      
+        
+          <li><a href="https://github.com/sbeholder32167" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> 피드</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://sbeholder32167.github.io">HS Workshop</a>. 제작 지원:  <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

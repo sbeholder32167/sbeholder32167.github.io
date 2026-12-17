@@ -1,4 +1,48 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sbeholder32167.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sbeholder32167.github.io/" rel="alternate" type="text/html" /><updated>2026-12-02T11:46:27+09:00</updated><id>https://sbeholder32167.github.io/feed.xml</id><title type="html">HS Workshop</title><subtitle>앱이나 웹 어플리케이션 등을 개발하는 1인 개발자입니다.</subtitle><author><name>Silent Beholder</name></author><entry><title type="html">Resource Server Template Code 백지화</title><link href="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/" rel="alternate" type="text/html" title="Resource Server Template Code 백지화" /><published>2026-12-02T10:10:00+09:00</published><updated>2026-12-02T10:10:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/"><![CDATA[<p><br />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sbeholder32167.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sbeholder32167.github.io/" rel="alternate" type="text/html" /><updated>2026-12-17T11:16:47+09:00</updated><id>https://sbeholder32167.github.io/feed.xml</id><title type="html">HS Workshop</title><subtitle>앱이나 웹 어플리케이션 등을 개발하는 1인 개발자입니다.</subtitle><author><name>Silent Beholder</name></author><entry><title type="html">OIDC Template Code-Client 개선</title><link href="https://sbeholder32167.github.io/posts/2026-12-17-posts-progress/" rel="alternate" type="text/html" title="OIDC Template Code-Client 개선" /><published>2026-12-17T10:20:00+09:00</published><updated>2026-12-17T10:20:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-progress</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-12-17-posts-progress/"><![CDATA[<p><br />
+   오랫만에 OIDC Template Code 개선 소식을 올립니다.
+<br /></p>
+<hr />
+
+<div style="font-size:18px;">
+안녕하세요.<br />
+OIDC Template Code-Client에 대한 개선 사항에 대한 후기(?)입니다.<br />
+<br />
+<hr />
+이전 포스트에서 알려드린 대로, 지속적으로 Keycloak 관련 각 기능이나 SPI등의 숙지 및 PoC를 진행중에 있습니다.
+그러면서 문득, 템플릿 코드가 과연 사용자 입장에서 사용하기 용이할까? 라는 생각이 들었습니다.<br />
+저도 다른 프로젝트 참여 시 타사의 솔루션이나 애플리케이션을 연동하고 붙이는 작업을 한 경험이 있습니다만,
+솔루션을 이해하기 어려우면 개발자가 적용하기도 어려워지고, 목적한 기능의 구현도 쉽지않게 되지요.<br />
+제가 만든 템플릿 코드는 그렇게 이해하기 어렵지 않다라는 생각이 들었지만, 그건 제 생각이겠거니 싶었습니다.<br />
+그래서, 잠시 Keycloak의 학습 및 PoC를 중단하고, 템플릿 코드의 개선 작업에 착수했습니다.<br />
+<br />
+<hr />
+제 템플릿 코드는 레거시 XML 설정으로 구성된 코드 패키지입니다.<br />
+XML 설정 라인수만 200 Lines 가까이 되지요.<br />
+저는 이것이 처음에 사용하시는 분들에게 그리 어렵지 않을 거라고 생각했습니다. Spring 설정 기술을 응용한 것이라 대중적이라고 생각했으니까요.<br />
+하지만 제가 예전에 경험한 타사 솔루션 적용 후기를 생각해보니, 대중적이지 않다는 문제보다는, 이해하기 어렵고 적용하기 '번거로워서' 사용을 하지 않겠다는 생각이 들었습니다.<br />
+이해하기에 어떤가 확인해보니 아키텍쳐 및 시퀀스 다이어그램 등 필수적인 설명도 없더군요.<br />
+XML 설정은 커스터마이징 포인트가 여기저기 파일 내에 흩어져 있어서 적용하기에 충분히 '번거로울'것 같다는 생각이 들었습니다.<br />
+이 문제들을 처리하고자 개선 작업에 착수 했습니다.<br />
+<hr />
+템플릿 코드의 중요 Bean(세션 및 관련 Bean들)의 경우는 사용자 커스터마이징이 많지 않을 것이라 판단되었습니다.<br />
+그런 중요 Bean들의 정의는 Java 설정 파일로 분리하고, 사용자 분들은 오직 XML 만 커스터마이징 하면 적용이 완료되게끔 개선하였습니다.<br />
+물론 XML 커스터마이징이 쉽지는 않습니다. 5종의 추상 인터페이스 구현체를 등록하고, 각종 OIDC 설정 파라미터를 관련 Bean에 적용해야 합니다.<br />
+하지만, 사용자 커스터마이징 포인트와 그렇지 않은 영역을 분리한 것은 사용자 입장에서 번거로움을 줄여주는 포인트가 아닐까 생각합니다.<br />
+여기저기 주석찾아보며 흩어져있는 커스터마이징 포인트를 찾아 고치고 적용하는 것보다는 훨씬 나은 사용자 경험이 아닐까 싶습니다.<br />
+또한 사용자분들의 이해를 돕기위해 아키텍쳐 다이어그램과 시퀀스 다이어그램을 작성했습니다.<br />
+이로서 본 템플릿 코드가 사용자 기존 인증 체계에 영향을 최소화 하는 설계임을 굳이 강조하지 않아도 충분히 확인하시는데 용이하게 되었다고 생각합니다.<br />
+<hr />
+물론 이번 개선이 끝이 아니고 문제점을 발견하거나 필요 시 지속적으로 개선할 예정입니다<br />
+이번 개선 사항의 나머지 내용은 Products &gt; OIDC Template Code 섹션에서 찾아보실 수 있습니다.<br />
+<br />
+<hr />
+<br />
+이렇게 템플릿 코드를 개선하고 나니, FGA 기능을 연동하는 Authz 패키지 또한 확인해보게 되었습니다.<br />
+확인해보니 개선해야할 포인트가 매우 많더군요.<br />
+아마도 바로 개선작업에 착수해야 할것 같습니다.<br />
+<br />
+감사합니다<br />
+</div>]]></content><author><name>Silent Beholder</name></author><summary type="html"><![CDATA[오랫만에 OIDC Template Code 개선 소식을 올립니다.]]></summary></entry><entry><title type="html">Resource Server Template Code 백지화</title><link href="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/" rel="alternate" type="text/html" title="Resource Server Template Code 백지화" /><published>2026-12-02T10:10:00+09:00</published><updated>2026-12-02T10:10:00+09:00</updated><id>https://sbeholder32167.github.io/posts/posts-discuss</id><content type="html" xml:base="https://sbeholder32167.github.io/posts/2026-12-02-posts-discuss/"><![CDATA[<p><br />
  Legacy Resource Server를 위한 템플릿 코드는 만들지 않기로 결정했습니다.
 <br /></p>
 <hr />
